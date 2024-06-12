@@ -22,6 +22,7 @@
       - style: 포맷팅, 세미콜론 누락 등.
       - refactor: 리팩터링
       - test: 테스트
+      - chore: 코드와 관련 없는 내용 수정 (Ex. 수치 조정, 파일 삭제 등)
 
 - Pull Request
    - Issue와 연동하기
